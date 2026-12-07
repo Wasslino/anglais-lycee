@@ -518,7 +518,7 @@
           <div class="search-results" id="searchResults" aria-live="polite"></div>
           <div class="stats">
             <div class="stat"><b>48</b><span>PDF d'examens officiels (2ème année Bac)</span></div>
-            <div class="stat"><b>29</b><span>leçons &amp; fiches en accès libre</span></div>
+            <div class="stat"><b>32</b><span>leçons &amp; fiches en accès libre</span></div>
             <div class="stat"><b>3</b><span>niveaux du lycée</span></div>
             <div class="stat"><b>100 %</b><span>gratuit pour démarrer</span></div>
           </div>
@@ -587,7 +587,7 @@
             <p><strong>Filières :</strong> Sciences · Lettres · Sciences Humaines — toutes filières</p>
             <p>L'année du diplôme : programme complet, méthode d'examen et entraînement sur les vraies annales du ministère.</p>
             <ul>
-              <li>9 leçons &amp; fiches complètes (grammaire, writing, reading)</li>
+              <li>12 leçons &amp; fiches complètes (grammaire, writing, reading)</li>
               <li>59 PDF d'examens nationaux 2020–2026, corrigés compris</li>
               <li>Quiz du jour et préparation ciblée (Reading 15 · Language 15 · Writing 10)</li>
             </ul>
@@ -600,7 +600,7 @@
 
       <!-- ======== LEÇONS ======== -->
       <section id="lecons">
-        <div class="sec-head"><h2>Leçons &amp; fiches</h2><span class="count">Programme officiel — Tronc Commun, 1ère &amp; 2ème année du Baccalauréat · 29 fiches</span></div>
+        <div class="sec-head"><h2>Leçons &amp; fiches</h2><span class="count">Programme officiel — Tronc Commun, 1ère &amp; 2ème année du Baccalauréat · 32 fiches</span></div>
         <p class="sec-sub">Chaque leçon suit le même format : la règle, la formule en évidence, des exemples, et le piège qui tombe à l'examen. Filtre par niveau pour ne voir que ce qui te concerne.</p>
 
         <div class="lesson-filters" role="group" aria-label="Filtrer les leçons par niveau">
@@ -614,7 +614,7 @@
         <div class="progress-strip" id="progressStrip">
           <div class="progress-strip-top">
             <strong>Ta progression</strong>
-            <span id="progressText">0 / 29 leçons lues · score quiz total 0 / 92</span>
+            <span id="progressText">0 / 32 leçons lues · score quiz total 0 / 101</span>
           </div>
           <div class="progress-bar"><i id="progressBar"></i></div>
           <div class="progress-strip-foot">
@@ -840,7 +840,7 @@
     </footer>
 
     <script>
-      /* ================= Données — Leçons (29 fiches, 3 niveaux) ================= */
+      /* ================= Données — Leçons (32 fiches, 3 niveaux) ================= */
             var LESSONS = [
         /* --- Tronc Commun --- */
         { title: "Present Simple vs Present Continuous", type: "Grammaire", level: "tc", levelLabel: "Tronc Commun", unit: "Bases — Tronc Commun", desc: "Habitudes vs action en cours : I play / I am playing, les mots-signaux (every day, now, look!) et l'erreur classique des verbes d'état.",
@@ -1048,6 +1048,27 @@
             signalsTitle: "Formules utiles", signals: "Dear + prénom · How are you? · I'm writing to... · Let me know · Best wishes, · Love,",
             trap: "une lettre informelle n'utilise JAMAIS les formules formelles (Dear Sir, Yours faithfully) ; et on ne signe pas avec son nom de famille complet — juste le prénom.",
             exo: [{ q: "Complète l'ouverture : « ___ Sara, How are you? I hope you are well. »", a: "Dear — on commence une lettre informelle par Dear + prénom." }, { q: "Complète la fin de la lettre : « Write soon! ___ , Adam »", a: "Love (ou Best wishes) — on termine une lettre informelle par une formule amicale, puis juste le prénom." }] } },
+        { title: "Infinitive vs Gerund", type: "Grammaire", level: "2bac", levelLabel: "2ème année Bac", unit: "Programme 2ème année du Baccalauréat", desc: "Savoir quand mettre to + verbe ou verbe + -ing : une règle simple, testée chaque année à l'examen. Par exemple : I enjoy swimming, but I want to swim.",
+          content: { purpose: "Après certains verbes, on met to + verbe (l'infinitif) ; après d'autres, on met verbe + -ing (le gérondif). Le choix dépend du verbe qui est avant, pas du sens de la phrase.",
+            formula: "Subject + <strong>verb</strong> + <strong>to + base verb</strong> OU <strong>verb + -ing</strong>",
+            examples: ["I <strong>want to travel</strong> to London.", "He <strong>enjoys playing</strong> football.", "We <strong>look forward to seeing</strong> you."],
+            signalsTitle: "Mots-signaux", signals: "to + base verb : want · decide · hope · plan · promise · agree · refuse · learn · need · would like — verbe + -ing : like · love · hate · enjoy · finish · stop · avoid · practise · suggest · mind · keep · consider — après une préposition : interested in · good at · tired of · look forward to + V-ing",
+            trap: "« I enjoy to swim » est FAUX : enjoy prend le gérondif → « I enjoy swimming ». Et « I want swimming » est FAUX aussi : want prend l'infinitif → « I want to swim ». C'est le verbe qui est avant qui décide de la forme.",
+            exo: [{ q: "Complète : « I enjoy ___ (swim) in the sea. »", a: "swimming — enjoy + verbe + -ing." }, { q: "Complète : « She decided ___ (stay) at home. »", a: "to stay — decide + to + base verb." }] } },
+        { title: "Passive Voice with Modals", type: "Grammaire", level: "2bac", levelLabel: "2ème année Bac", unit: "Programme 2ème année du Baccalauréat", desc: "Ajoute un modal devant le passif : modal + be + participe passé. Exemple : The homework must be done.",
+          content: { purpose: "La voix passive avec un modal sert à exprimer une obligation, une possibilité ou un conseil sans dire qui fait l'action : on met l'accent sur ce qui doit être fait.",
+            formula: "Subject + <strong>modal</strong> + <strong>be</strong> + <strong>past participle</strong> — can / must / should + be + participe passé",
+            examples: ["The homework <strong>must be done</strong> before Friday.", "This book <strong>can be read</strong> in one day.", "The rules <strong>should be respected</strong> by all students."],
+            signalsTitle: "Mots-signaux", signals: "can = pouvoir, être possible · must = devoir, obligation · should = conseil · may / might / could = possibilité · be + participe passé après chaque modal",
+            trap: "N'oublie jamais BE entre le modal et le participe passé, et utilise le participe passé, pas la base verbale : « This book can done in one day » est faux, on dit « This book can be done in one day » ; « The homework must be do » est faux, on dit « The homework must be done ».",
+            exo: [{ q: "Mets au passif : « You must do the homework. »", a: "The homework must be done." }, { q: "Mets au passif : « Students should respect the rules. »", a: "The rules should be respected." }] } },
+        { title: "Despite / Although", type: "Grammaire", level: "2bac", levelLabel: "2ème année Bac", unit: "Programme 2ème année du Baccalauréat", desc: "Exprimer la concession : malgré la pluie, on sort quand même — despite + nom ou verbe en -ing, although + phrase complète, et le piège classique à éviter.",
+          content: { purpose: "Despite et although expriment la concession : deux idées opposées dans une seule phrase. Despite = malgré, although = bien que.",
+            formula: "<strong>Despite</strong> + nom / verbe en <strong>-ing</strong> · <strong>Although</strong> + sujet + verbe",
+            examples: ["Despite the rain, we <strong>went out</strong>. (= malgré la pluie)", "Although it <strong>was raining</strong>, we went out.", "Despite <strong>being tired</strong>, she studied."],
+            signalsTitle: "Mots-signaux", signals: "despite = malgré · in spite of = malgré · although = bien que · though = bien que / pourtant · even though = même si / bien que (plus fort)",
+            trap: "« Despite it was raining » est faux : despite ne prend jamais une phrase complète. Dis « Although it was raining » ou « Despite the rain ». Et jamais « despite of » : despite n'a pas de of, seul « in spite of » en a un. De même, « Although the rain, we went out » est faux : although a besoin d'une phrase complète, pas d'un nom.",
+            exo: [{ q: "Complète : « Despite ___ , we went out. » (the rain / it was raining)", a: "the rain — despite + nom." }, { q: "Complète : « Although ___ , she studied. » (being tired / she was tired)", a: "she was tired — although + sujet + verbe." }] } },
       ];
 
       var YEARS = [2026, 2025, 2024, 2023, 2022, 2021, 2020];
@@ -1374,7 +1395,7 @@
       function slugifyTitle(t) {
         return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
       }
-      /* Dossiers réels quand le titre complet donnerait un autre slug (10 leçons, sinon lien cassé). */
+      /* Dossiers réels quand le titre complet donnerait un autre slug (11 leçons, sinon lien cassé). */
       var SLUG_OVERRIDES = {
         "Conditionals & Wishes": "conditionals-types-2-3",
         "Countables & Quantifiers — some / any, much / many": "countables-and-quantifiers",
@@ -1385,7 +1406,8 @@
         "Will vs Be going to — future plans": "will-vs-be-going-to",
         "Used to — past habits": "used-to",
         "Relative Pronouns — who, which, whose": "relative-pronouns",
-        "Too & Enough": "too-and-enough"
+        "Too & Enough": "too-and-enough",
+        "Passive Voice with Modals": "passive-with-modals"
       };
       var LESSON_SLUGS = LESSONS.map(function (l) { return SLUG_OVERRIDES[l.title] || slugifyTitle(l.title); });
       LESSONS.forEach(function (l, i) {
@@ -1620,6 +1642,21 @@
           { q: "Which is the best way to end an informal letter to a friend?", options: ["Love, Adam", "Yours faithfully,", "Yours sincerely,", "Best regards,"], answer: 0, expl: "Love, suivi du prénom, est une formule amicale. Yours faithfully et Yours sincerely sont des formules formelles." },
           { q: "Which expression is too formal for a letter to a friend?", options: ["How are you?", "Let me know!", "Thanks a lot!", "I am writing to formally request your assistance."], answer: 3, expl: "« I am writing to formally request your assistance » est une formule très formelle, à réserver aux lettres officielles. Dans une lettre à un ami, on dit simplement : I'm writing to ask for your advice." }
         ],
+        [ /* 29 — Infinitive vs Gerund */
+          { q: "Choisis la bonne forme : « I want ___ English. »", options: ["to learn", "learning", "learn", "learns"], answer: 0, expl: "want + to + base verb : I want to learn English." },
+          { q: "Choisis la bonne forme : « They enjoy ___ football. »", options: ["to play", "playing", "play", "plays"], answer: 1, expl: "enjoy + verbe + -ing : They enjoy playing football." },
+          { q: "Choisis la bonne forme : « He stopped ___ to answer the phone. »", options: ["smoking", "to smoke", "smoke", "smokes"], answer: 0, expl: "stop + -ing = arrêter une activité (fumer) ; il s'est arrêté de fumer pour répondre au téléphone." }
+        ],
+        [ /* 30 — Passive Voice with Modals */
+          { q: "Choisis la bonne forme : « The homework ___ before Friday. »", options: ["must do", "must been done", "must be done", "must be do"], answer: 2, expl: "must + be + participe passé : must be done." },
+          { q: "Choisis la bonne forme : « This book ___ in one day. »", options: ["can read", "can be read", "can been read", "can be reading"], answer: 1, expl: "can + be + participe passé : can be read. N'oublie pas be." },
+          { q: "Mets au passif : « Students should respect the rules. »", options: ["The rules should respect.", "The rules should be respecting.", "The rules should respected.", "The rules should be respected."], answer: 3, expl: "should + be + participe passé : should be respected." }
+        ],
+        [ /* 31 — Despite / Although */
+          { q: "Choisis la phrase correcte.", options: ["Despite it was raining, we went out.", "Although the rain, we went out.", "Despite the rain, we went out.", "Despite of the rain, we went out."], answer: 2, expl: "Despite + nom (the rain). « Despite it was raining » et « despite of » sont faux ; although a besoin d'une phrase complète." },
+          { q: "Complète : « ___ she was tired, she studied. »", options: ["Despite", "In spite", "Although", "Despite of"], answer: 2, expl: "Although + phrase complète (she was tired). Despite prend un nom ou un verbe en -ing." },
+          { q: "Complète : « ___ being tired, she studied. »", options: ["Although", "Despite", "Even", "Though she"], answer: 1, expl: "Despite + verbe en -ing (being tired). Although prend une phrase complète." }
+        ],
       ];
 
       function markLessonRead(i) {
@@ -1637,9 +1674,9 @@
       }
       function updateProgressUI() {
         var txt = document.getElementById("progressText");
-        if (txt) txt.textContent = llProgress.length + " / 29 leçons lues · score quiz total " + quizTotal() + " / " + quizMax();
+        if (txt) txt.textContent = llProgress.length + " / 32 leçons lues · score quiz total " + quizTotal() + " / " + quizMax();
         var bar = document.getElementById("progressBar");
-        if (bar) bar.style.width = (llProgress.length / 29 * 100) + "%";
+        if (bar) bar.style.width = (llProgress.length / 32 * 100) + "%";
         lessonCards.forEach(function (card, idx) {
           var zone = card.querySelector(".progress-badges");
           if (!zone) return;
