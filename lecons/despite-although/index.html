@@ -149,6 +149,17 @@
           window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
       <script defer src="/_vercel/insights/script.js"></script>
+    <!-- Compte gratuit obligatoire : contenu masqué tant que la connexion n'est pas vérifiée -->
+    <script>
+      document.documentElement.classList.add('ll-auth-pending');
+      setTimeout(function () {
+        if (!document.documentElement.classList.contains('ll-auth-pending')) return;
+        var parts = window.location.pathname.split('/').filter(Boolean);
+        var slug = parts[parts.length - 1] === 'index.html' ? parts[parts.length - 2] : parts[parts.length - 1];
+        window.location.replace('../../connexion/?retour=' + encodeURIComponent('lecons/' + slug + '/'));
+      }, 12000);
+    </script>
+    <style>html.ll-auth-pending { background: #faf7f1; } html.ll-auth-pending body { visibility: hidden; }</style>
   </head>
   <body>
     <header class="site-header">
@@ -378,5 +389,6 @@
         }
       })();
     </script>
+    <script type="module" src="../../assets/auth-guard.js"></script>
   </body>
 </html>
