@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-20HZBQ6SFK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-20HZBQ6SFK');
+</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="Connecte-toi ou crée ton compte gratuit LinguaLink pour ouvrir les leçons et les annales du Bac." />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <title>Se connecter — LinguaLink</title>
+    <style>
+      :root {
+        --navy: #1b2a4a;
+        --navy-deep: #131f38;
+        --gold: #c8891b;
+        --gold-soft: #f3e3c2;
+        --bg: #faf7f1;
+        --surface: #ffffff;
+        --surface-2: #f3eee3;
+        --ink: #23202a;
+        --ink-soft: #5b5648;
+        --line: #e3dcc9;
+        --green: #1e7d4f;
+        --green-bg: #e2f2e8;
+        --red: #b3352b;
+        --red-bg: #f9e6e3;
+        --radius: 16px;
+        --shadow: 0 2px 10px rgba(27, 42, 74, 0.08);
+        --shadow-lift: 0 10px 26px rgba(27, 42, 74, 0.14);
+        --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+        --font-body: "Inter", "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --navy: #22335a;
+          --navy-deep: #16223c;
+          --gold: #e0a63e;
+          --gold-soft: #3a3018;
+          --bg: #14161d;
+          --surface: #1e2129;
+          --surface-2: #262a34;
+          --ink: #efece4;
+          --ink-soft: #b3ac9c;
+          --line: #343845;
+          --green: #4cc084;
+          --green-bg: #173527;
+          --red: #e07a6e;
+          --red-bg: #3d201c;
+          --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+          --shadow-lift: 0 10px 26px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { overflow-x: clip; }
+      body {
+        margin: 0;
+        font-family: var(--font-body);
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+      }
+      h1 { font-family: var(--font-display); line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+      a { color: inherit; }
+
+      .site-header { background: linear-gradient(135deg, var(--navy-deep), var(--navy) 60%, #24365f); color: #fff; padding: 18px 20px 26px; text-align: center; border-bottom: 4px solid var(--gold); }
+      .brand { display: flex; align-items: center; justify-content: center; gap: 12px; text-decoration: none; }
+      .brand img { height: 56px; width: auto; }
+      .brand .wordmark { font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; letter-spacing: .14em; color: #f5efe2; }
+      .brand .wordmark em { color: var(--gold); font-style: normal; }
+      .site-header p { margin: 8px 0 0; color: #d9d0b8; font-size: .95rem; }
+
+      main { flex: 1; width: 100%; max-width: 460px; margin: 0 auto; padding: 32px 18px 40px; }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-lift);
+        padding: 26px 24px 24px;
+      }
+      .card h1 { font-size: 1.55rem; color: var(--navy); }
+      @media (prefers-color-scheme: dark) { .card h1 { color: var(--ink); } }
+      .card h1::after { content: ""; display: block; width: 46px; height: 3px; border-radius: 2px; background: var(--gold); margin-top: 10px; }
+      .intro { color: var(--ink-soft); margin: 14px 0 20px; font-size: 0.97rem; }
+
+      .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 5px; margin-bottom: 20px; }
+      .tab {
+        font: inherit; font-weight: 700; font-size: 0.93rem; cursor: pointer;
+        border: 0; border-radius: 8px; padding: 10px 8px;
+        background: transparent; color: var(--ink-soft);
+      }
+      .tab[aria-selected="true"] { background: var(--navy); color: #f5efe2; box-shadow: var(--shadow); }
+
+      .field { display: grid; gap: 6px; margin-bottom: 14px; }
+      .field label { font-weight: 600; font-size: 0.92rem; }
+      .field input {
+        font: inherit; font-size: 1rem; color: var(--ink);
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 10px; padding: 12px 14px; width: 100%;
+      }
+      .field input:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: var(--gold); }
+      .hint { font-size: 0.85rem; color: var(--ink-soft); margin: -6px 0 14px; }
+
+      .btn {
+        display: block; width: 100%; text-decoration: none; font-weight: 700; font-size: 0.98rem;
+        padding: 13px 18px; border-radius: 10px; border: 1px solid transparent; cursor: pointer;
+        font-family: inherit; text-align: center;
+        transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+      }
+      .btn:hover:not(:disabled) { transform: translateY(-1px); }
+      .btn:disabled { opacity: 0.6; cursor: wait; }
+      .btn-gold { background: var(--gold); color: #fff; box-shadow: 0 4px 14px rgba(200, 137, 27, 0.35); }
+      .btn-gold:hover:not(:disabled) { filter: brightness(1.08); }
+      .btn-google {
+        background: var(--surface); color: var(--ink); border-color: var(--line);
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+      }
+      .btn-google:hover:not(:disabled) { border-color: var(--gold); }
+      .btn-ghost { background: transparent; border-color: var(--line); color: var(--ink); }
+      .btn-ghost:hover:not(:disabled) { border-color: var(--gold); color: var(--gold); }
+
+      .sep { display: flex; align-items: center; gap: 12px; color: var(--ink-soft); font-size: 0.88rem; margin: 18px 0; }
+      .sep::before, .sep::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+      .forgot { text-align: center; margin: 14px 0 0; }
+      .forgot button {
+        font: inherit; font-size: 0.92rem; background: none; border: 0; cursor: pointer;
+        color: var(--gold); font-weight: 600; text-decoration: underline; padding: 4px;
+      }
+
+      .msg { display: none; border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; margin-bottom: 16px; }
+      .msg.show { display: block; }
+      .msg-error { background: var(--red-bg); color: var(--red); border: 1px solid var(--red); }
+      .msg-ok { background: var(--green-bg); color: var(--green); border: 1px solid var(--green); }
+
+      .already { display: none; text-align: center; }
+      .already.show { display: block; }
+      .already p { color: var(--ink-soft); }
+      .already .btn { margin-top: 12px; }
+
+      .back-home { text-align: center; margin-top: 20px; font-size: 0.93rem; }
+      .back-home a { color: var(--gold); font-weight: 600; }
+      footer { text-align: center; color: var(--ink-soft); font-size: .85rem; padding: 0 18px 32px; }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script>
+          window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+      <script defer src="/_vercel/insights/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../">
+        <img src="../assets/logo-mark.webp" alt="Logo LinguaLink" width="68" height="64" />
+        <span class="wordmark">LINGUA<em>LINK</em></span>
+      </a>
+      <p>Anglais au lycée Maroc</p>
+    </header>
+
+    <main>
+      <div class="card">
+        <h1>Bienvenue sur LinguaLink</h1>
+        <p class="intro">Les leçons et les annales sont gratuites. Crée ton compte gratuit (30 secondes) ou connecte-toi pour les ouvrir.</p>
+
+        <div class="msg" id="msg" role="alert" aria-live="polite"></div>
+
+        <div class="already" id="alreadyBox">
+          <p id="alreadyText">Tu es déjà connecté.</p>
+          <a class="btn btn-gold" id="alreadyContinue" href="../">Continuer</a>
+          <button type="button" class="btn btn-ghost" id="alreadySignOut">Se déconnecter</button>
+        </div>
+
+        <div id="authForms">
+          <div class="tabs" role="tablist" aria-label="Connexion ou inscription">
+            <button type="button" class="tab" id="tabLogin" role="tab" aria-selected="true">Se connecter</button>
+            <button type="button" class="tab" id="tabRegister" role="tab" aria-selected="false">Créer un compte gratuit</button>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <div class="field">
+              <label for="loginEmail">Email</label>
+              <input type="email" id="loginEmail" name="email" autocomplete="email" inputmode="email" required placeholder="ton@email.com" />
+            </div>
+            <div class="field">
+              <label for="loginPassword">Mot de passe</label>
+              <input type="password" id="loginPassword" name="password" autocomplete="current-password" required placeholder="Ton mot de passe" />
+            </div>
+            <button type="submit" class="btn btn-gold" id="loginBtn">Se connecter</button>
+            <p class="forgot"><button type="button" id="forgotBtn">Mot de passe oublié ?</button></p>
+          </form>
+
+          <form id="registerForm" novalidate hidden>
+            <div class="field">
+              <label for="registerName">Ton nom</label>
+              <input type="text" id="registerName" name="name" autocomplete="name" required placeholder="Prénom et nom" />
+            </div>
+            <div class="field">
+              <label for="registerEmail">Email</label>
+              <input type="email" id="registerEmail" name="email" autocomplete="email" inputmode="email" required placeholder="ton@email.com" />
+            </div>
+            <div class="field">
+              <label for="registerPassword">Mot de passe</label>
+              <input type="password" id="registerPassword" name="password" autocomplete="new-password" required minlength="6" placeholder="Choisis un mot de passe" />
+            </div>
+            <p class="hint">Au moins 6 caractères. Garde-le pour toi, ne le donne à personne.</p>
+            <button type="submit" class="btn btn-gold" id="registerBtn">Créer mon compte gratuit</button>
+          </form>
+
+          <div class="sep">ou</div>
+
+          <button type="button" class="btn btn-google" id="googleBtn">
+            <svg width="19" height="19" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C41 35.4 44 30.2 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+            Continuer avec Google
+          </button>
+        </div>
+      </div>
+
+      <p class="back-home"><a href="../">← Retour à l'accueil</a></p>
+    </main>
+
+    <footer>LinguaLink — anglais au lycée, gratuit pour tous les lycéens marocains.</footer>
+
+    <script type="module">
+      import { auth, googleProvider, safeRetour, retourUrl, firstAuthState } from "../assets/auth-guard.js";
+      import {
+        signInWithEmailAndPassword,
+        createUserWithEmailAndPassword,
+        updateProfile,
+        signInWithPopup,
+        sendPasswordResetEmail,
+        signOut,
+      } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+      const params = new URLSearchParams(window.location.search);
+      const retour = safeRetour(params.get("retour") || "");
+      const destination = retourUrl(retour);
+
+      const msg = document.getElementById("msg");
+      const authForms = document.getElementById("authForms");
+      const alreadyBox = document.getElementById("alreadyBox");
+      const tabLogin = document.getElementById("tabLogin");
+      const tabRegister = document.getElementById("tabRegister");
+      const loginForm = document.getElementById("loginForm");
+      const registerForm = document.getElementById("registerForm");
+      const buttons = ["loginBtn", "registerBtn", "googleBtn"].map((id) => document.getElementById(id));
+
+      let justSignedIn = false;
+
+      function showMsg(text, ok) {
+        msg.textContent = text;
+        msg.className = "msg show " + (ok ? "msg-ok" : "msg-error");
+      }
+      function clearMsg() {
+        msg.textContent = "";
+        msg.className = "msg";
+      }
+      function setBusy(busy) {
+        buttons.forEach((b) => { b.disabled = busy; });
+      }
+      function go() {
+        window.location.replace(destination);
+      }
+
+      function selectTab(register) {
+        tabLogin.setAttribute("aria-selected", String(!register));
+        tabRegister.setAttribute("aria-selected", String(register));
+        loginForm.hidden = register;
+        registerForm.hidden = !register;
+        clearMsg();
+      }
+      tabLogin.addEventListener("click", () => selectTab(false));
+      tabRegister.addEventListener("click", () => selectTab(true));
+      if (params.get("onglet") === "inscription") selectTab(true);
+
+      const ERRORS = {
+        "auth/invalid-email": "Cet email n'est pas valide. Vérifie l'adresse et réessaie.",
+        "auth/user-not-found": "Aucun compte avec cet email. Crée ton compte gratuit avec l'onglet « Créer un compte gratuit ».",
+        "auth/wrong-password": "Mot de passe incorrect. Réessaie, ou clique sur « Mot de passe oublié ? ».",
+        "auth/invalid-credential": "Email ou mot de passe incorrect. Vérifie et réessaie.",
+        "auth/email-already-in-use": "Un compte existe déjà avec cet email. Connecte-toi avec l'onglet « Se connecter ».",
+        "auth/weak-password": "Mot de passe trop court : il faut au moins 6 caractères.",
+        "auth/too-many-requests": "Trop d'essais. Attends quelques minutes, puis réessaie.",
+        "auth/network-request-failed": "Pas de connexion Internet. Vérifie ta connexion et réessaie.",
+        "auth/popup-closed-by-user": "La fenêtre Google a été fermée avant la fin. Réessaie quand tu veux.",
+        "auth/popup-blocked": "Ton navigateur a bloqué la fenêtre Google. Autorise les fenêtres pop-up pour ce site, puis réessaie.",
+        "auth/account-exists-with-different-credential": "Un compte existe déjà avec cet email, mais avec un mot de passe. Connecte-toi avec ton email et ton mot de passe.",
+        "auth/operation-not-allowed": "Cette façon de se connecter n'est pas encore activée. Essaie avec email et mot de passe.",
+        "auth/unauthorized-domain": "La connexion Google n'est pas autorisée sur cette adresse du site. Essaie avec email et mot de passe.",
+      };
+      function errorText(error) {
+        return ERRORS[error && error.code] || "Quelque chose n'a pas marché. Réessaie dans un instant.";
+      }
+
+      loginForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        clearMsg();
+        const email = document.getElementById("loginEmail").value.trim();
+        const password = document.getElementById("loginPassword").value;
+        if (!email || !password) {
+          showMsg("Écris ton email et ton mot de passe.");
+          return;
+        }
+        setBusy(true);
+        try {
+          justSignedIn = true;
+          await signInWithEmailAndPassword(auth, email, password);
+          go();
+        } catch (error) {
+          justSignedIn = false;
+          setBusy(false);
+          showMsg(errorText(error));
+        }
+      });
+
+      registerForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        clearMsg();
+        const name = document.getElementById("registerName").value.trim();
+        const email = document.getElementById("registerEmail").value.trim();
+        const password = document.getElementById("registerPassword").value;
+        if (!name) {
+          showMsg("Écris ton nom, pour qu'on sache qui tu es.");
+          return;
+        }
+        if (!email || !password) {
+          showMsg("Écris ton email et choisis un mot de passe.");
+          return;
+        }
+        if (password.length < 6) {
+          showMsg("Mot de passe trop court : il faut au moins 6 caractères.");
+          return;
+        }
+        setBusy(true);
+        try {
+          justSignedIn = true;
+          const credential = await createUserWithEmailAndPassword(auth, email, password);
+          try {
+            await updateProfile(credential.user, { displayName: name });
+          } catch {
+            // Le compte existe déjà : un échec du nom ne doit pas bloquer l'élève.
+          }
+          go();
+        } catch (error) {
+          justSignedIn = false;
+          setBusy(false);
+          showMsg(errorText(error));
+        }
+      });
+
+      document.getElementById("googleBtn").addEventListener("click", async () => {
+        clearMsg();
+        setBusy(true);
+        try {
+          justSignedIn = true;
+          await signInWithPopup(auth, googleProvider);
+          go();
+        } catch (error) {
+          justSignedIn = false;
+          setBusy(false);
+          showMsg(errorText(error));
+        }
+      });
+
+      document.getElementById("forgotBtn").addEventListener("click", async () => {
+        clearMsg();
+        const email = document.getElementById("loginEmail").value.trim();
+        if (!email) {
+          showMsg("Écris d'abord ton email dans le champ Email, puis clique sur « Mot de passe oublié ? ».");
+          document.getElementById("loginEmail").focus();
+          return;
+        }
+        setBusy(true);
+        try {
+          await sendPasswordResetEmail(auth, email);
+          showMsg("Email envoyé à " + email + " : ouvre-le et clique sur le lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams.", true);
+        } catch (error) {
+          showMsg(errorText(error));
+        } finally {
+          setBusy(false);
+        }
+      });
+
+      // Si l'élève arrive déjà connecté, proposer de continuer (ou de changer de compte).
+      firstAuthState().then((user) => {
+        if (!user || justSignedIn) return;
+        const name = (user.displayName || user.email || "").trim();
+        document.getElementById("alreadyText").textContent =
+          "Tu es déjà connecté" + (name ? " en tant que " + name : "") + ".";
+        document.getElementById("alreadyContinue").href = destination;
+        authForms.hidden = true;
+        alreadyBox.classList.add("show");
+      });
+
+      document.getElementById("alreadySignOut").addEventListener("click", async () => {
+        try {
+          await signOut(auth);
+        } catch {
+          // Même en cas d'erreur, on réaffiche le formulaire.
+        }
+        alreadyBox.classList.remove("show");
+        authForms.hidden = false;
+        clearMsg();
+      });
+    </script>
+  </body>
+</html>
